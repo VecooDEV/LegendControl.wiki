@@ -1,0 +1,32 @@
+### CheckLegends command
+Shows the current chance and approximate appearance time of the legendary Pokemon.
+
+Permission: `legendcontrol.command.checkleg`
+
+Command:
+* /checkleg
+
+***
+
+### LegendControl command
+Command for basic mod management.
+
+Permission: `legendcontrol.command.main`
+
+Command:
+* /lc add <chance> - Adds the specified chance to the appearance of a legendary Pokémon.
+* /lc set <chance> - Sets the specified chance for a legendary Pokémon to appear.
+* /lc reload - Reloading configs.
+
+***
+
+### LegendaryTrust command
+Command changing the list of your trust legends.
+
+Permission: `legendcontrol.command.ltrust`
+
+Command:
+* /ltrust add <player> - Adds a player to the trusted list.
+* /ltrust remove <player> - Removes a player from the trusted list.
+* /ltrust remove all - Removes all players from the trusted list
+* /ltrust list - List of players on the trusted list.
