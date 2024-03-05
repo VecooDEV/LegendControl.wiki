@@ -1,7 +1,7 @@
 ### CheckLegends command
 Shows the current chance and approximate appearance time of the legendary Pokemon.
 
-Level permission: '0 (All players)'
+Level permission: `0 (All players)`
 
 Command:
 * /checkleg
@@ -11,7 +11,7 @@ Command:
 ### LegendControl command
 Command for basic mod management.
 
-Level permission: '2 (OP players)'
+Level permission: `2 (OP players)`
 
 Command:
 * /lc add <chance> - Adds the specified chance to the appearance of a legendary Pokémon.
@@ -23,7 +23,7 @@ Command:
 ### LegendaryTrust command
 Command changing the list of your trust legends.
 
-Level permission: '0 (All players)'
+Level permission: `0 (All players)`
 
 Command:
 * /ltrust add <player> - Adds a player to the trusted list.
