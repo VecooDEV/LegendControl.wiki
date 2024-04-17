@@ -11,7 +11,7 @@ Command:
 ### LegendControl command
 Command for basic mod management.
 
-Permission: `legendcontrol.command.main`
+Permission: `minecraft.command.lc`
 
 Command:
 * /lc add <chance> - Adds the specified chance to the appearance of a legendary Pokémon.
@@ -23,7 +23,7 @@ Command:
 ### LegendaryTrust command
 Command changing the list of your trust legends.
 
-Permission: `legendcontrol.command.ltrust`
+Permission: `minecraft.command.ltrust`
 
 Command:
 * /ltrust add <player> - Adds a player to the trusted list.
