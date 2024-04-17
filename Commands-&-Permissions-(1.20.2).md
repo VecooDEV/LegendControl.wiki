@@ -1,7 +1,7 @@
 ### CheckLegends command
 Shows the current chance and approximate appearance time of the legendary Pokemon.
 
-Permission: `legendcontrol.command.checkleg`
+Permission: `minecraft.command.checkleg`
 
 Command:
 * /checkleg
