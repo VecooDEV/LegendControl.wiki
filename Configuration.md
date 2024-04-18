@@ -12,4 +12,4 @@ legendary-repeat: true # Can the same legendary Pokemon be repeated?
 repeat-spawn-to-player: true # Can a legendary Pokemon appear for the same player based on the maximum IP list?
 blacklist-legendary: # List of Legendary Pokemon that cannot appear.
 - regieleki
-- regidrago```
+- regidrago
