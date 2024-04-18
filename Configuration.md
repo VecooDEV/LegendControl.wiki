@@ -1,5 +1,5 @@
 # Example:
-`trust-limit: 15
+trust-limit: 15
 protected-time: 300
 base-chance: 10
 step-spawn-chance: 5
@@ -11,4 +11,4 @@ legendary-repeat: true
 repeat-spawn-to-player: true
 blacklist-legendary:
 - regieleki
-- regidrago`
+- regidrago
