@@ -11,7 +11,9 @@ Command:
 ### LegendControl command
 Command for basic mod management.
 
-Permission: `minecraft.command.lc`
+Permission 1.12.2: `minecraft.command.legendcontrol.lc`
+Permission 1.16.5: `()`
+Permission 1.20.2: `minecraft.command.lc`
 
 Command:
 * /lc add <chance> - Adds the specified chance to the appearance of a legendary Pokémon.
