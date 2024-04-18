@@ -1,7 +1,11 @@
 ### CheckLegends command
 Shows the current chance and approximate appearance time of the legendary Pokemon.
 
-Permission: `minecraft.command.checkleg`
+Permission 1.12.2: `minecraft.command.legendcontrol.checkleg`
+
+Permission 1.16.5: `Level 0 (All players)`
+
+Permission 1.20.2: `minecraft.command.checkleg`
 
 Command:
 * /checkleg
@@ -27,7 +31,12 @@ Command:
 ### LegendaryTrust command
 Command changing the list of your trust legends.
 
-Permission: `minecraft.command.ltrust`
+
+Permission 1.12.2: `minecraft.command.legendcontrol.ltrust`
+
+Permission 1.16.5: `Level 0 (All players)`
+
+Permission 1.20.2: `minecraft.command.ltrust`
 
 Command:
 * /ltrust add <player> - Adds a player to the trusted list.
