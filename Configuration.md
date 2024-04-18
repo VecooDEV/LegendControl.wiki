@@ -1,4 +1,4 @@
-## Example:
+### Example
 
     trust-limit: 15
     protected-time: 300
