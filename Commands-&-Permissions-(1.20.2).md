@@ -12,7 +12,9 @@ Command:
 Command for basic mod management.
 
 Permission 1.12.2: `minecraft.command.legendcontrol.lc`
-Permission 1.16.5: `()`
+
+Permission 1.16.5: `Level 2 (OP players)`
+
 Permission 1.20.2: `minecraft.command.lc`
 
 Command:
