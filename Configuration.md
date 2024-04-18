@@ -1,6 +1,6 @@
 ### Example config
 
-    trust-limit: 15 # Maximum number of players in the trust list.
+    &4trust-limit: 15 # Maximum number of players in the trust list.
     protected-time: 300 # The number of seconds before the protection of a legendary Pokemon is removed.
     base-chance: 10 # Base chance for legendary Pokemon.
     step-spawn-chance: 5 # A chance added to the base chance upon failure.
