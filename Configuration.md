@@ -1,5 +1,6 @@
 # Example:
-trust-limit: 15
+
+    trust-limit: 15
 protected-time: 300
 base-chance: 10
 step-spawn-chance: 5
