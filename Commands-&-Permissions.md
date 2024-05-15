@@ -5,7 +5,7 @@ Permission 1.12.2: `minecraft.command.legendcontrol.checkleg`
 
 Permission 1.16.5: `Level 0 (All players)`
 
-Permission 1.20.2: `minecraft.command.checkleg`
+Permission 1.20.2: `minecraft.command.checkleg` (Level 0)
 
 Command:
 * /checkleg
@@ -19,7 +19,7 @@ Permission 1.12.2: `minecraft.command.legendcontrol.lc`
 
 Permission 1.16.5: `Level 2 (OP players)`
 
-Permission 1.20.2: `minecraft.command.lc`
+Permission 1.20.2: `minecraft.command.lc` (Level 2)
 
 Command:
 * /lc add <chance> - Adds the specified chance to the appearance of a legendary Pokémon.
@@ -36,7 +36,7 @@ Permission 1.12.2: `minecraft.command.legendcontrol.ltrust`
 
 Permission 1.16.5: `Level 0 (All players)`
 
-Permission 1.20.2: `minecraft.command.ltrust`
+Permission 1.20.2: `minecraft.command.ltrust` (Level 0)
 
 Command:
 * /ltrust add <player> - Adds a player to the trusted list.
