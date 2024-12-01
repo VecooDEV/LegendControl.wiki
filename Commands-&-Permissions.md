@@ -1,7 +1,17 @@
 ### CheckLegends command
 Shows the current chance and approximate appearance time of the legendary Pokemon.
 
-Permission: `minecraft.command.checklegends` | Level 0 (All players)
+Permission: `minecraft.command.checkleg`
+
+Command:
+* /checkleg
+
+***
+
+### CheckLegends modify command
+Additionally shows possible legendary Pokemon.
+
+Permission: `minecraft.command.checkleg.modify`
 
 Command:
 * /checkleg
@@ -11,15 +21,12 @@ Command:
 ### LegendControl command
 Command for basic mod management.
 
-Permission: `minecraft.command.legendcontrol` | Level 2 (Only OP)
+Permission: `minecraft.command.lc`
 
 Command:
 * /lc add <chance> - Adds the specified chance to the appearance of a legendary Pokemon.
 * /lc remove <chance> - Remove the specified chance to the appearance of a legendary Pokemon.
 * /lc set <chance> - Sets the specified chance for a legendary Pokémon to appear.
-* /lc blacklist add <player> - Add a player to the blacklist for the appearance of legendary Pokemon.
-* /lc blacklist remove <player> - Remove a player the blacklist for the appearance of legendary Pokemon.
-* /lc blacklist remove all - Remove players the blacklist for the appearance of legendary Pokemon.
 * /lc reload - Reloading configs.
 
 ***
@@ -27,7 +34,7 @@ Command:
 ### LegendaryTrust command
 Command changing the list of your trust legends.
 
-Permission: `minecraft.command.legendarytrust` | Level 0 (All players)
+Permission: `minecraft.command.ltrust`
 
 Command:
 * /ltrust add <player> - Adds a player to the trusted list.
