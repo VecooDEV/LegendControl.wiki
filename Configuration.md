@@ -1,4 +1,4 @@
-### Example LegendControl config
+### Example main config
 
 ```
 location-time: 600 #The amount of seconds time before the pokemon location is announced. 0 to disable.
@@ -17,3 +17,4 @@ blacklist-dimensions: false #Will the blacklist of dimension be included?
 blacklist-dimension-list: #Names of all excluded dimensions.
 - the_nether
 - the_end
+```
