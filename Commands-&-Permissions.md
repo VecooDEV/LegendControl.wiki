@@ -41,3 +41,4 @@ Command:
 * /ltrust remove <player> - Removes a player from the trusted list.
 * /ltrust remove all - Removes all players from the trusted list
 * /ltrust list - List of players on the trusted list.
+* /ltrust reload - Reloading configs.
