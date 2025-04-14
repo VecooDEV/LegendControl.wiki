@@ -13,7 +13,7 @@ notify-personal-legendary-spawn: true #Notifying the player about the appearance
 notify-legendary-catch: true #Message about the capture of a legendary pokemon to the entire server.
 notify-legendary-defeat: true #Message about the defeat of a legendary pokemon to the entire server.
 notify-legendary-despawn: true #Message about the despawn of a legendary pokemon to the entire server.
-blacklist-dimensions: false # Will the blacklist of dimension be included?
-blacklist-dimension-list: # Names of all excluded dimensions.
+blacklist-dimensions: false #Will the blacklist of dimension be included?
+blacklist-dimension-list: #Names of all excluded dimensions.
 - the_nether
 - the_end
