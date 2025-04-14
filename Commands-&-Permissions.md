@@ -31,7 +31,7 @@ Command:
 
 ***
 
-### LegendaryTrust command
+### LegendaryTrust command (Defender module)
 Command changing the list of your trust legends.
 
 Permission: `minecraft.command.ltrust`
