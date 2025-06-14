@@ -2,7 +2,7 @@
 
 ```
 location-time: 600 # The amount of seconds time before the pokemon location is announced. 0 to disable.
-despawn-time: 1800 # The number of seconds until the legendary pokemon is completely despawn.
+despawn-time: 1800 # The number of seconds until the legendary pokemon is completely despawn. 0 to disable.
 base-chance: 10.0 # Base chance for legendary pokemon.
 step-spawn-chance: 5.0 # A chance added to the base chance upon failure.
 random-time-spawn-min: 0 # The minimum number of seconds added to display the team time, it only changes the time visually.
