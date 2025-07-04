@@ -25,3 +25,21 @@ blacklist-dimension-list: # Names of all excluded dimensions.
 trust-limit: 15 # Maximum number of players in the trust list. Set to 0 to disable.
 protected-time: 300 # The number of seconds before the protection of a legendary pokemon is removed.
 ```
+
+### Example storage config
+```
+storage-type: JSON # Data storage type, you can choose: JSON, MySQL, MariaDB and PostgreSQL.
+storage-path-json: /%directory%/storage/LegendControl/ # Directory where mod data will be written if the storage type is JSON.
+address: 127.0.0.1:3306
+database: minecraft
+username: root
+password: password
+prefix: legendcontrol_
+max-pool-size: 10
+minimum-idle: 10
+max-life-time: 1800000
+keep-alive-time: 60000
+connection-timeout: 5000
+use-ssl: true
+thread-pool: 5 # Increasing this parameter will result in more efficient database operation, but will reduce server performance.
+```
