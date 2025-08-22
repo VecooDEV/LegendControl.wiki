@@ -5,8 +5,8 @@ location-time: 600 # The amount of seconds time before the pokemon location is a
 despawn-time: 1800 # The number of seconds until the legendary pokemon is completely despawn. 0 to disable.
 base-chance: 10.0 # Base chance for legendary pokemon.
 step-spawn-chance: 5.0 # A chance added to the base chance upon failure.
-random-time-spawn-min: 0 # The minimum number of seconds added to display the team time, it only changes the time visually.
-random-time-spawn-max: 300 # The maximum number of seconds added to display the team time, it only changes the time visually.
+random-time-spawn-min: 0 # The minimum number of seconds added to display the command time, it only changes the time visually.
+random-time-spawn-max: 300 # The maximum number of seconds added to display the command time, it only changes the time visually.
 legendary-particle: true # Will legendary pokemon have particles?
 particle-name: dragon_breath # The name of the particle to display legendary pokemon.
 notify-personal-legendary-spawn: true # Notifying the player about the appearance of a legendary pokemon.
