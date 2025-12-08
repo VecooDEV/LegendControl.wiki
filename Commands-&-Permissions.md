@@ -1,5 +1,5 @@
 ### CheckLegends command
-Shows the current chance and approximate appearance time of the legendary Pokemon.
+Shows the current chance and approximate appearance time of the legendary pokemon.
 
 Permission: `minecraft.command.checkleg`
 
@@ -9,7 +9,7 @@ Command:
 ***
 
 ### CheckLegends modify command
-Additionally shows possible legendary Pokemon.
+Additionally shows possible legendary pokemon.
 
 Permission: `minecraft.command.checkleg.modify`
 
@@ -24,9 +24,9 @@ Command for basic mod management.
 Permission: `minecraft.command.lc`
 
 Command:
-* /lc add <chance> - Adds the specified chance to the appearance of a legendary Pokemon.
-* /lc remove <chance> - Remove the specified chance to the appearance of a legendary Pokemon.
-* /lc set <chance> - Sets the specified chance for a legendary Pokémon to appear.
+* /lc add <chance> - Adds the specified chance to the appearance of a legendary pokemon.
+* /lc remove <chance> - Remove the specified chance to the appearance of a legendary pokemon.
+* /lc set <chance> - Sets the specified chance for a legendary pokemon to appear.
 * /lc reload - Reloading configs.
 
 ***
