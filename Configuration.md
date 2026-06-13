@@ -19,6 +19,12 @@ random-time-spawn-min: 0
 # The maximum number of seconds added to display the command time, it only changes the time visually.
 random-time-spawn-max: 300
 
+# The time threshold for a legendary pokemon when you need to add time.
+threshold-remaining: 300
+
+# Additional time for legendary spawn time if threshold is exceeded.
+additional-time-remaining: 300
+
 # Will legendary pokemon have particles?
 legendary-particle: true
 
